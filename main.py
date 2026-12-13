@@ -16,7 +16,7 @@ class NexaBot(discord.Client):
 bot = NexaBot()
 
 @bot.tree.command(
-    name="pay",
+    name="pakpay",
     description="Show Nexa Blox payment details"
 )
 async def pakpay(interaction: discord.Interaction):
@@ -24,7 +24,7 @@ async def pakpay(interaction: discord.Interaction):
         "Official number of Nexa blox\n"
         "Number: 03422546664\n"
         "Name: Muhammad Amin\n"
-        "Method: Jazzcash"
+        "Method: Easypaisa"
     )
 
 bot.run(os.getenv("DISCORD_TOKEN"))
