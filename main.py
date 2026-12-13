@@ -16,7 +16,7 @@ class NexaBot(discord.Client):
 bot = NexaBot()
 
 @bot.tree.command(
-    name="pakpay",
+    name="pay",
     description="Show Nexa Blox payment details"
 )
 async def pakpay(interaction: discord.Interaction):
